@@ -1,6 +1,6 @@
 package com.nuvary.platform.shared.interfaces.rest.transform;
 
-import com.acme.center.platform.shared.application.result.ApplicationError;
+import com.nuvary.platform.shared.application.result.ApplicationError;
 import org.jspecify.annotations.NullMarked;
 import org.jspecify.annotations.Nullable;
 import org.springframework.context.i18n.LocaleContextHolder;

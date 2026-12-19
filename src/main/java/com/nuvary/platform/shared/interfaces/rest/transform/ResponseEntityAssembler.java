@@ -1,8 +1,8 @@
 package com.nuvary.platform.shared.interfaces.rest.transform;
 
-import com.acme.center.platform.shared.application.result.ApplicationError;
-import com.acme.center.platform.shared.application.result.Result;
-import com.acme.center.platform.shared.interfaces.rest.transform.ProblemDetailFromApplicationErrorAssembler;
+import com.nuvary.platform.shared.application.result.ApplicationError;
+import com.nuvary.platform.shared.application.result.Result;
+import com.nuvary.platform.shared.interfaces.rest.transform.ProblemDetailFromApplicationErrorAssembler;
 import org.jspecify.annotations.NullMarked;
 import org.springframework.http.HttpStatusCode;
 import org.springframework.http.ResponseEntity;

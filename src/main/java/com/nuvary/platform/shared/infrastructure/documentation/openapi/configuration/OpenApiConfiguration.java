@@ -48,15 +48,15 @@ public class OpenApiConfiguration {
                         .description(this.applicationDescription)
                         .version(this.applicationVersion)
                         .contact(new Contact()
-                                .name("ACME Learning Center Support")
-                                .email("support@acme-learning.com")
-                                .url("https://acme-learning.com/support"))
+                                .name("Nuvary Support")
+                                .email("support@nuvary.com")
+                                .url("https://nuvary.com/support"))
                         .license(new License()
                                 .name("Apache 2.0")
                                 .url("https://www.apache.org/licenses/LICENSE-2.0.html")))
                 .externalDocs(new ExternalDocumentation()
-                        .description("ACME Learning Platform wiki Documentation")
-                        .url("https://acme-learning-platform.wiki.github.io/docs"));
+                        .description("Nuvary Platform wiki Documentation")
+                        .url("https://nuvary-platform.wiki.github.io/docs"));
 
         // Add server configurations
         openApi.servers(List.of(
@@ -64,10 +64,10 @@ public class OpenApiConfiguration {
                         .url("http://localhost:8080")
                         .description("Local Development Environment"),
                 new Server()
-                        .url("https://staging-api.acme-learning.com")
+                        .url("https://staging-api.nuvary.com")
                         .description("Staging Environment"),
                 new Server()
-                        .url("https://api.acme-learning.com")
+                        .url("https://api.nuvary.com")
                         .description("Production Environment")
         ));
 
